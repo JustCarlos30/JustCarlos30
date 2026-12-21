@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 316" width="1200" height="316" role="img" aria-labelledby="t d">
   <title id="t">Carlos Jarero, Software Engineer</title>
-  <desc id="d">Titi, a pale lavender ghost with two dark rectangular eyes, next to the name Carlos Jarero and the line: local video tools and Spanish-language skills for AI agents. Below, a video editing timeline with two clips named taller-videos and skills-videos-cortos.</desc>
+  <desc id="d">Titi, a pale lavender ghost with two dark rectangular eyes, next to the name Carlos Jarero and the line: tools for builders, AI agents, developer workflows and local-first software. Below, a git graph where three branches leave main and merge back.</desc>
   <rect width="1200" height="316" fill="#ffffff"/>
 
   <g id="titi" transform="translate(84 58) scale(20)">
@@ -16,22 +16,13 @@
   </g>
 
   <text x="276" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="54" font-weight="600" letter-spacing="-1.2" fill="#1f2328">Carlos Jarero</text>
-  <text x="278" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="22" fill="#59636e">Local video tools and Spanish-language skills for AI agents.</text>
+  <text x="278" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="22" fill="#59636e">Tools for builders: AI agents, developer workflows and local-first software.</text>
   <text x="278" y="184" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#59636e">Software Engineer · Albo · Mexico</text>
 
-  <g stroke="#d1d9e0" stroke-width="1"><line x1="100" y1="226" x2="100" y2="235"/><line x1="116" y1="226" x2="116" y2="230"/><line x1="132" y1="226" x2="132" y2="230"/><line x1="148" y1="226" x2="148" y2="230"/><line x1="164" y1="226" x2="164" y2="230"/><line x1="180" y1="226" x2="180" y2="230"/><line x1="196" y1="226" x2="196" y2="230"/><line x1="212" y1="226" x2="212" y2="230"/><line x1="228" y1="226" x2="228" y2="235"/><line x1="244" y1="226" x2="244" y2="230"/><line x1="260" y1="226" x2="260" y2="230"/><line x1="276" y1="226" x2="276" y2="230"/><line x1="292" y1="226" x2="292" y2="230"/><line x1="308" y1="226" x2="308" y2="230"/><line x1="324" y1="226" x2="324" y2="230"/><line x1="340" y1="226" x2="340" y2="230"/><line x1="356" y1="226" x2="356" y2="235"/><line x1="372" y1="226" x2="372" y2="230"/><line x1="388" y1="226" x2="388" y2="230"/><line x1="404" y1="226" x2="404" y2="230"/><line x1="420" y1="226" x2="420" y2="230"/><line x1="436" y1="226" x2="436" y2="230"/><line x1="452" y1="226" x2="452" y2="230"/><line x1="468" y1="226" x2="468" y2="230"/><line x1="484" y1="226" x2="484" y2="235"/><line x1="500" y1="226" x2="500" y2="230"/><line x1="516" y1="226" x2="516" y2="230"/><line x1="532" y1="226" x2="532" y2="230"/><line x1="548" y1="226" x2="548" y2="230"/><line x1="564" y1="226" x2="564" y2="230"/><line x1="580" y1="226" x2="580" y2="230"/><line x1="596" y1="226" x2="596" y2="230"/><line x1="612" y1="226" x2="612" y2="235"/><line x1="628" y1="226" x2="628" y2="230"/><line x1="644" y1="226" x2="644" y2="230"/><line x1="660" y1="226" x2="660" y2="230"/><line x1="676" y1="226" x2="676" y2="230"/><line x1="692" y1="226" x2="692" y2="230"/><line x1="708" y1="226" x2="708" y2="230"/><line x1="724" y1="226" x2="724" y2="230"/><line x1="740" y1="226" x2="740" y2="235"/><line x1="756" y1="226" x2="756" y2="230"/><line x1="772" y1="226" x2="772" y2="230"/><line x1="788" y1="226" x2="788" y2="230"/><line x1="804" y1="226" x2="804" y2="230"/><line x1="820" y1="226" x2="820" y2="230"/><line x1="836" y1="226" x2="836" y2="230"/><line x1="852" y1="226" x2="852" y2="230"/><line x1="868" y1="226" x2="868" y2="235"/><line x1="884" y1="226" x2="884" y2="230"/><line x1="900" y1="226" x2="900" y2="230"/><line x1="916" y1="226" x2="916" y2="230"/><line x1="932" y1="226" x2="932" y2="230"/><line x1="948" y1="226" x2="948" y2="230"/><line x1="964" y1="226" x2="964" y2="230"/><line x1="980" y1="226" x2="980" y2="230"/><line x1="996" y1="226" x2="996" y2="235"/><line x1="1012" y1="226" x2="1012" y2="230"/><line x1="1028" y1="226" x2="1028" y2="230"/><line x1="1044" y1="226" x2="1044" y2="230"/><line x1="1060" y1="226" x2="1060" y2="230"/><line x1="1076" y1="226" x2="1076" y2="230"/><line x1="1092" y1="226" x2="1092" y2="230"/><line x1="1108" y1="226" x2="1108" y2="230"/><line x1="1124" y1="226" x2="1124" y2="235"/></g>
-  <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#59636e">
-    <text x="64" y="257">V1</text>
-    <text x="64" y="283">A1</text>
-  </g>
-  <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#1f2328">
-    <rect x="100.5" y="242.5" width="419" height="21" rx="3" fill="#f6f8fa" stroke="#d1d9e0"/>
-    <text x="110" y="257">taller-videos</text>
-    <rect x="420.5" y="268.5" width="559" height="21" rx="3" fill="#f6f8fa" stroke="#d1d9e0"/>
-    <text x="430" y="283">skills-videos-cortos</text>
-  </g>
-  <g fill="#8250df" stroke="#8250df">
-    <line x1="720" y1="222" x2="720" y2="296" stroke-width="2"/>
-    <path d="M713 216 H727 V222 L720 228 L713 222 Z" stroke="none"/>
-  </g>
+  <g fill="none" stroke="#d1d9e0" stroke-width="2"><path d="M220 262 C244 262 236 236 260 236 H480 C504 236 496 262 520 262"/><path d="M440 262 C464 262 456 288 480 288 H780 C804 288 796 262 820 262"/><path d="M760 262 C784 262 776 236 800 236 H960 C984 236 976 262 1000 262"/></g>
+  <line x1="100" y1="262" x2="1080" y2="262" stroke="#59636e" stroke-width="2"/>
+  <circle cx="300" cy="236" r="4.5" fill="#ffffff" stroke="#59636e" stroke-width="2"/><circle cx="380" cy="236" r="4.5" fill="#ffffff" stroke="#59636e" stroke-width="2"/><circle cx="450" cy="236" r="4.5" fill="#ffffff" stroke="#59636e" stroke-width="2"/><circle cx="520" cy="288" r="4.5" fill="#ffffff" stroke="#59636e" stroke-width="2"/><circle cx="600" cy="288" r="4.5" fill="#ffffff" stroke="#59636e" stroke-width="2"/><circle cx="680" cy="288" r="4.5" fill="#ffffff" stroke="#59636e" stroke-width="2"/><circle cx="750" cy="288" r="4.5" fill="#ffffff" stroke="#59636e" stroke-width="2"/><circle cx="840" cy="236" r="4.5" fill="#ffffff" stroke="#59636e" stroke-width="2"/><circle cx="920" cy="236" r="4.5" fill="#ffffff" stroke="#59636e" stroke-width="2"/><circle cx="130" cy="262" r="5" fill="#59636e"/><circle cx="220" cy="262" r="5" fill="#59636e"/><circle cx="330" cy="262" r="5" fill="#59636e"/><circle cx="440" cy="262" r="5" fill="#59636e"/><circle cx="520" cy="262" r="5" fill="#59636e"/><circle cx="640" cy="262" r="5" fill="#59636e"/><circle cx="760" cy="262" r="5" fill="#59636e"/><circle cx="820" cy="262" r="5" fill="#59636e"/><circle cx="1000" cy="262" r="5" fill="#59636e"/>
+  <circle cx="1080" cy="262" r="11" fill="none" stroke="#8250df" stroke-width="2"/>
+  <circle cx="1080" cy="262" r="5.5" fill="#8250df"/>
+  <text x="56" y="266" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#59636e">main</text>
 </svg>

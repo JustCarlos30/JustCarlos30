@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
-  <img src="assets/header.svg" alt="Carlos Jarero, Software Engineer. Titi, a pale lavender ghost with two dark rectangular eyes, next to the name and the line: local video tools and Spanish-language skills for AI agents. Below, a video timeline with clips named taller-videos and skills-videos-cortos." width="100%" />
+  <img src="assets/header.svg" alt="Carlos Jarero, Software Engineer. Titi, a pale lavender ghost with two dark rectangular eyes, next to the name and the line: tools for builders, AI agents, developer workflows and local-first software. Below, a git graph where three branches leave main and merge back." width="100%" />
 </picture>
 
 <p align="center">
@@ -11,7 +11,7 @@
 I'm Carlos Jarero, a Software Engineer with 5 years of experience,
 working at Albo, a fintech in Mexico.
 
-I build local video tools and Spanish-language skills for AI agents.
+I build tools for builders: AI agents, developer workflows and local-first software.
 Claude lover. Codex fan.
 
 ## Selected work
