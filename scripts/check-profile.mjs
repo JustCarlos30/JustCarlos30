@@ -58,6 +58,8 @@ for (const m of readme.matchAll(/(?:src="|!\[[^\]]*\]\()(assets\/[^"\s)]+)/g)) {
 
 // Header SVG: present, referenced, well-formed enough, self-contained
 must(existsSync("assets/header.svg"), "assets/header.svg is missing");
+must(existsSync("assets/header-dark.svg"), "assets/header-dark.svg is missing");
+must(readme.includes('srcset="assets/header-dark.svg"'), "README must offer header-dark.svg for dark mode");
 must(readme.includes("assets/header.svg"), "README must embed assets/header.svg");
 if (existsSync("assets/header.svg")) {
   const svg = readFileSync("assets/header.svg", "utf8");
@@ -73,8 +75,7 @@ if (existsSync("assets/header.svg")) {
   must(/<title[\s>]/.test(svg) && /<desc[\s>]/.test(svg), "header.svg needs <title> and <desc>");
   must(!/<(animate|set)[\s>]/i.test(svg), "header.svg must be static");
   must(!/(href|src)="(?!#)/i.test(svg) && !/url\((?!#)/i.test(svg), "header.svg must only reference internal ids");
-  must(/AFTER HOURS/.test(svg), "header.svg needs the AFTER HOURS label");
-  must(/feTurbulence/.test(svg), "header.svg needs film grain (feTurbulence)");
+  must(!/feTurbulence|radialGradient|feGaussianBlur/.test(svg), "header.svg stays flat: no grain, glow or blur");
 }
 
 if (fail.length) {
